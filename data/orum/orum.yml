@@ -1,0 +1,13 @@
+name: "Orum"
+description: "Orum is a live conversation platform and AI-powered dialer for sales teams to increase connect rates. It supports parallel dialing and integrates with major CRMs. Pricing is paid for sales organizations."
+source_url: "https://orum.com/"
+category: "Dialers"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+  - "parallel-dialer"
+  - "live-conversation"
+icon_url: "https://icons.duckduckgo.com/ip3/orum.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://orum.com/>\n"
+updated_at: "2026-11-21 11:40"

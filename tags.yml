@@ -1,0 +1,90 @@
+- id: paid
+  name: "Paid"
+- id: api
+  name: "API"
+- id: ai-powered
+  name: "AI-Powered"
+- id: cold-email
+  name: "Cold Email"
+- id: unlimited-mailboxes
+  name: "Unlimited Mailboxes"
+- id: deliverability
+  name: "Deliverability"
+- id: multichannel
+  name: "Multichannel"
+- id: freemium
+  name: "Freemium"
+- id: b2b-database
+  name: "B2B Database"
+- id: sales-intelligence
+  name: "Sales Intelligence"
+- id: enterprise
+  name: "Enterprise"
+- id: sales-execution
+  name: "Sales Execution"
+- id: forecasting
+  name: "Forecasting"
+- id: revenue-orchestration
+  name: "Revenue Orchestration"
+- id: conversation-intelligence
+  name: "Conversation Intelligence"
+- id: sales-engagement
+  name: "Sales Engagement"
+- id: agency
+  name: "Agency"
+- id: social-selling
+  name: "Social Selling"
+- id: linkedin-automation
+  name: "LinkedIn Automation"
+- id: lead-enrichment
+  name: "Lead Enrichment"
+- id: parallel-dialer
+  name: "Parallel Dialer"
+- id: live-conversation
+  name: "Live Conversation"
+- id: crm-synchronization
+  name: "CRM Synchronization"
+- id: sales-cadence
+  name: "Sales Cadence"
+- id: email-warm-up
+  name: "Email Warm-up"
+- id: lead-generation
+  name: "Lead Generation"
+- id: email-finder
+  name: "Email Finder"
+- id: email-verifier
+  name: "Email Verifier"
+- id: gmail
+  name: "Gmail"
+- id: google-workspace
+  name: "Google Workspace"
+- id: email-sequences
+  name: "Email Sequences"
+- id: email-tracking
+  name: "Email Tracking"
+- id: outlook
+  name: "Outlook"
+- id: salesforce
+  name: "Salesforce"
+- id: cadence
+  name: "Cadence"
+- id: linkedin
+  name: "LinkedIn"
+- id: recruitment
+  name: "Recruitment"
+- id: chrome-extension
+  name: "Chrome Extension"
+- id: sender-reputation
+  name: "Sender Reputation"
+- id: spam-testing
+  name: "Spam Testing"
+- id: spam-placement
+  name: "Spam Placement"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: marketing-automation
+  name: "Marketing Automation"
+- id: email-campaigns
+  name: "Email Campaigns"

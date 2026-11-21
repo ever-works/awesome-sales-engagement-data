@@ -1,0 +1,13 @@
+name: "Reply.io"
+description: "Reply.io is a sales engagement platform that automates multichannel outreach across email, LinkedIn, and phone. It includes AI-powered SDR agents and deliverability tools for outbound teams. Offers paid plans with a free trial."
+source_url: "https://reply.io/"
+category: "Sales Engagement Suites"
+tags:
+  - "paid"
+  - "api"
+  - "ai-powered"
+  - "multichannel"
+  - "sales-engagement"
+icon_url: "https://icons.duckduckgo.com/ip3/reply.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://reply.io/>\n"
+updated_at: "2026-11-21 11:40"

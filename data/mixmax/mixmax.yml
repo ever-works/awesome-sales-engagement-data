@@ -1,0 +1,13 @@
+name: "Mixmax"
+description: "Mixmax is a sales engagement platform built inside Gmail and Google Workspace for email sequences, scheduling, and CRM updates. It serves account executives and customer success teams. Offers a free plan and paid tiers."
+source_url: "https://mixmax.com/"
+category: "Sales Engagement Suites"
+tags:
+  - "freemium"
+  - "api"
+  - "gmail"
+  - "google-workspace"
+  - "email-sequences"
+icon_url: "https://icons.duckduckgo.com/ip3/mixmax.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://mixmax.com/>\n"
+updated_at: "2026-11-21 11:40"

@@ -1,0 +1,12 @@
+name: "Mailshake"
+description: "Mailshake is a sales engagement tool for cold email outreach, social selling, and phone follow-ups. It is aimed at small and mid-sized sales teams running simple campaigns. Pricing is paid with annual and monthly options."
+source_url: "https://mailshake.com/"
+category: "Cold Email Platforms"
+tags:
+  - "paid"
+  - "api"
+  - "cold-email"
+  - "social-selling"
+icon_url: "https://icons.duckduckgo.com/ip3/mailshake.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://mailshake.com/>\n"
+updated_at: "2026-11-21 11:40"

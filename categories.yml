@@ -1,0 +1,12 @@
+- id: cold-email-platforms
+  name: "Cold Email Platforms"
+- id: sales-engagement-suites
+  name: "Sales Engagement Suites"
+- id: warm-up-and-deliverability
+  name: "Warm-up & Deliverability"
+- id: linkedin-automation
+  name: "LinkedIn Automation"
+- id: dialers
+  name: "Dialers"
+- id: multichannel-sequences
+  name: "Multichannel Sequences"

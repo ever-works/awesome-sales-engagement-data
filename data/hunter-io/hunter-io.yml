@@ -1,0 +1,13 @@
+name: "Hunter.io"
+description: "Hunter.io is an email finder and verifier tool for locating professional email addresses associated with domains. It also offers basic cold email campaign sending. Offers a free plan and paid subscriptions."
+source_url: "https://hunter.io/"
+category: "Cold Email Platforms"
+tags:
+  - "freemium"
+  - "api"
+  - "cold-email"
+  - "email-finder"
+  - "email-verifier"
+icon_url: "https://icons.duckduckgo.com/ip3/hunter.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://hunter.io/>\n"
+updated_at: "2026-11-21 11:40"

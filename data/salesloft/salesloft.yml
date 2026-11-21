@@ -1,0 +1,13 @@
+name: "Salesloft"
+description: "Salesloft is a revenue orchestration platform for sales engagement, offering cadence management, email tracking, and conversation intelligence. It targets enterprise sales teams and revenue leaders. Pricing is enterprise-focused."
+source_url: "https://salesloft.com/"
+category: "Sales Engagement Suites"
+tags:
+  - "enterprise"
+  - "api"
+  - "ai-powered"
+  - "revenue-orchestration"
+  - "conversation-intelligence"
+icon_url: "https://icons.duckduckgo.com/ip3/salesloft.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://salesloft.com/>\n"
+updated_at: "2026-11-21 11:40"

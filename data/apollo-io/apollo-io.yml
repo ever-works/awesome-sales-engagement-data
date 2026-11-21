@@ -1,0 +1,13 @@
+name: "Apollo.io"
+description: "Apollo.io is a B2B sales intelligence and engagement platform combining a contact database with email sequences and calling features. It serves prospecting and sales teams looking for leads and outreach automation. Offers a free plan and paid tiers."
+source_url: "https://apollo.io/"
+category: "Sales Engagement Suites"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+  - "b2b-database"
+  - "sales-intelligence"
+icon_url: "https://icons.duckduckgo.com/ip3/apollo.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://apollo.io/>\n"
+updated_at: "2026-11-21 11:40"

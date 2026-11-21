@@ -1,0 +1,13 @@
+name: "Groove"
+description: "Groove by Clari is a sales engagement platform for managing email, call, and cadence workflows within Salesforce. It is designed for revenue teams using Salesforce as their CRM. Pricing is enterprise-focused."
+source_url: "https://groove.clari.com/"
+category: "Sales Engagement Suites"
+tags:
+  - "enterprise"
+  - "api"
+  - "salesforce"
+  - "sales-engagement"
+  - "cadence"
+icon_url: "https://icons.duckduckgo.com/ip3/groove.clari.com.ico"
+markdown: "## Pricing\n\nEnterprise.\n\n## Links\n\n- Website: <https://groove.clari.com/>\n"
+updated_at: "2026-11-21 11:40"

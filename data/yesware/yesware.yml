@@ -1,0 +1,13 @@
+name: "Yesware"
+description: "Yesware is a sales engagement tool for email tracking, templates, and meeting scheduling within Gmail and Outlook. It helps sales teams monitor prospect engagement and improve follow-up. Offers a free trial and paid plans."
+source_url: "https://yesware.com/"
+category: "Sales Engagement Suites"
+tags:
+  - "paid"
+  - "api"
+  - "email-tracking"
+  - "gmail"
+  - "outlook"
+icon_url: "https://icons.duckduckgo.com/ip3/yesware.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://yesware.com/>\n"
+updated_at: "2026-11-21 11:40"

@@ -1,0 +1,13 @@
+name: "Mautic"
+description: "Mautic is an open-source marketing automation platform for email campaigns, lead management, and workflow automation. It can be self-hosted and is used by organizations wanting full data control. Licensed under GNU GPL v2."
+source_url: "https://mautic.org/"
+category: "Sales Engagement Suites"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "marketing-automation"
+  - "email-campaigns"
+icon_url: "https://icons.duckduckgo.com/ip3/mautic.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://mautic.org/>\n- Repository: <https://github.com/mautic/mautic>\n\nLicense: GNU GPL v2.\n"
+updated_at: "2026-11-21 11:40"

@@ -1,0 +1,12 @@
+name: "Warmup Inbox"
+description: "Warmup Inbox is an email deliverability service that automates mailbox warm-up to improve sender reputation. It helps cold email senders avoid spam folders and maintain inbox placement. Pricing is paid per inbox."
+source_url: "https://warmupinbox.com/"
+category: "Warm-up & Deliverability"
+tags:
+  - "paid"
+  - "deliverability"
+  - "email-warm-up"
+  - "sender-reputation"
+icon_url: "https://icons.duckduckgo.com/ip3/warmupinbox.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://warmupinbox.com/>\n"
+updated_at: "2026-11-21 11:40"

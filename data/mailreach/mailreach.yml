@@ -1,0 +1,12 @@
+name: "Mailreach"
+description: "Mailreach is an email warm-up and deliverability testing platform for sales teams. It gradually increases sending volume and monitors spam placement across providers. Pricing is paid."
+source_url: "https://mailreach.co/"
+category: "Warm-up & Deliverability"
+tags:
+  - "paid"
+  - "deliverability"
+  - "email-warm-up"
+  - "spam-testing"
+icon_url: "https://icons.duckduckgo.com/ip3/mailreach.co.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://mailreach.co/>\n"
+updated_at: "2026-11-21 11:40"
