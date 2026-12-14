@@ -1,0 +1,13 @@
+name: "Lead Scorer"
+description: "Lead Scorer runs LinkedIn and email sequences for B2B teams. It finds and scores prospects against criteria for each offer and drafts the messages, which a person approves before they are sent. The free CRM includes an MCP server; sequences are on the paid plan."
+source_url: "https://lead-scorer.com/"
+category: "Multichannel Sequences"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+  - "multichannel"
+  - "linkedin-automation"
+icon_url: "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/assets/logo.png"
+markdown: "## Pricing\n\nFreemium. The CRM and MCP access are free; Pro is €99 per month with 1,000 credits for enrichment and scoring. One-time credit packs start at €49.\n\n## Links\n\n- Website: <https://lead-scorer.com/>\n- Pricing: <https://lead-scorer.com/#pricing>\n- MCP connection guide: <https://lead-scorer.com/docs/mcp>\n"
+updated_at: "2026-12-14 09:40"
