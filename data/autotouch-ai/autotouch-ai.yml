@@ -1,5 +1,5 @@
 name: "Autotouch AI"
-description: "AI-first sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel and power dialer), Unified Inbox, 2-way Attio and HubSpot sync, and a hosted MCP server."
+description: "Sales engagement platform for B2B teams with Research Tables, a 5-provider waterfall for work emails and mobile numbers, a parallel dialer for up to six lines, a unified inbox and a hosted MCP server. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. Attio and HubSpot sync is an add-on on the Growth plan."
 source_url: "https://www.autotouch.ai/"
 category: "Sales Engagement Suites"
 tags:
@@ -11,4 +11,5 @@ tags:
   - "lead-enrichment"
   - "parallel-dialer"
 icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
-markdown: "## Pricing\n\nPaid plans with a free trial (50 credits and an interactive demo, no credit card required). Starter is $299/mo (1 seat, no seat minimum, 5,000 credits), Growth starts at $599/mo (2 seats, 12,000 credits), and Enterprise is custom.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Documentation: <https://www.autotouch.ai/docs>\n- Parallel Dialer: <https://www.autotouch.ai/product/parallel-dialer>\n- GitHub & MCP Server: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
+markdown: "## Pricing\n\nPaid, with 50 free credits to try it and an interactive demo. Starter is $299 a month (1 seat, 5,000 credits), Growth starts at $599 a month (2 seats, 12,000 credits), and Enterprise is custom. The Attio and HubSpot integrations are an add-on on Growth and included in Enterprise.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Pricing: <https://www.autotouch.ai/pricing>\n- Documentation: <https://www.autotouch.ai/docs>\n- Parallel dialer: <https://www.autotouch.ai/product/parallel-dialer>\n- MCP server documentation: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
+updated_at: "2026-12-24 08:50"
